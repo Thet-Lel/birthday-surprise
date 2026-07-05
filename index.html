@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:Arial,sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ffd86f,#a18cd1);
+    background-size:400% 400%;
+    animation:bg 10s ease infinite;
+}
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+.card{
+    background:white;
+    width:360px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    z-index:2;
+}
+h1{
+    color:#ff4081;
+    margin:10px 0;
+}
+p{
+    color:#555;
+    margin:15px 0;
+}
+button{
+    background:#ff4081;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+button:hover{
+    background:#e91e63;
+}
+#msg{
+    display:none;
+    margin-top:20px;
+    color:#d81b60;
+    font-size:18px;
+}
+.balloon{
+    position:absolute;
+    bottom:-150px;
+    font-size:40px;
+    animation:float 10s linear infinite;
+}
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="balloon" style="left:10%;animation-delay:0s;">🎈</div>
+<div class="balloon" style="left:30%;animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:50%;animation-delay:4s;">🎈</div>
+<div class="balloon" style="left:70%;animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:90%;animation-delay:3s;">🎈</div>
+
+<div class="card">
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<div style="font-size:80px;">🎂</div>
+
+<p>
+Wishing you happiness, good health,
+success and lots of beautiful memories.
+</p>
+
+<button onclick="showWish()">💖 Open Your Surprise</button>
+
+<div id="msg">
+💌 <br><br>
+မွေးနေ့မှစပြီး ပျော်ရွှင်မှုတွေ၊
+ကျန်းမာခြင်းတွေ၊
+အောင်မြင်မှုတွေ အမြဲရရှိပါစေ။
+အိပ်မက်အားလုံး အကောင်အထည်ဖော်နိုင်ပါစေ။
+🎂🎉❤️
+</div>
+
+</div>
+
+<script>
+function showWish(){
+    document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
